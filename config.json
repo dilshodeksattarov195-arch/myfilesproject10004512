@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "userstringify",
+        "uuid": 18977472,
+        "checksum": "q4c3je"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
