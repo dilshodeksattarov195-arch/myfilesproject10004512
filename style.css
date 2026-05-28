@@ -1,0 +1,8 @@
+body { background: #a17041; margin: 0; font-family: sans-serif; }
+.cloud-dashboard { padding: 23px; display: flex; }
+.block-database-0 { color: #f0c336; font-size: 15px; margin-bottom: 5px; }
+.block-sms-1 { color: #363b26; font-size: 20px; margin-bottom: 5px; }
+.block-email-2 { color: #8ad4f2; font-size: 12px; margin-bottom: 5px; }
+.block-cluster-3 { color: #86499f; font-size: 12px; margin-bottom: 5px; }
+.block-sms-4 { color: #7bf9e4; font-size: 18px; margin-bottom: 5px; }
+.block-payment-5 { color: #9083fd; font-size: 16px; margin-bottom: 5px; }
